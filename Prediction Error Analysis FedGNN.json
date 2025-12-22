@@ -1,0 +1,1622 @@
+[
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3207,
+            "MSE": 0.2568,
+            "RMSE": 0.5068
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3249,
+            "MSE": 0.2929,
+            "RMSE": 0.5412
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3474,
+            "MSE": 0.3113,
+            "RMSE": 0.558
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3712,
+            "MSE": 0.3697,
+            "RMSE": 0.608
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3959,
+            "MSE": 0.463,
+            "RMSE": 0.6804
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.4087,
+            "MSE": 0.514,
+            "RMSE": 0.7169
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.423,
+            "MSE": 0.4405,
+            "RMSE": 0.6637
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.4153,
+            "MSE": 0.504,
+            "RMSE": 0.7099
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.4053,
+            "MSE": 0.4536,
+            "RMSE": 0.6735
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3049,
+            "MSE": 0.2258,
+            "RMSE": 0.4752
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3875,
+            "MSE": 1.0087,
+            "RMSE": 1.0044
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3486,
+            "MSE": 0.4268,
+            "RMSE": 0.6533
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3263,
+            "MSE": 0.2487,
+            "RMSE": 0.4987
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3643,
+            "MSE": 0.3351,
+            "RMSE": 0.5789
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3961,
+            "MSE": 0.7144,
+            "RMSE": 0.8452
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3759,
+            "MSE": 0.3242,
+            "RMSE": 0.5694
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3994,
+            "MSE": 0.4124,
+            "RMSE": 0.6422
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 50,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3567,
+            "MSE": 0.3254,
+            "RMSE": 0.5705
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3161,
+            "MSE": 0.1956,
+            "RMSE": 0.4423
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3123,
+            "MSE": 0.2201,
+            "RMSE": 0.4692
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3152,
+            "MSE": 0.2168,
+            "RMSE": 0.4656
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3303,
+            "MSE": 0.2275,
+            "RMSE": 0.477
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3277,
+            "MSE": 0.219,
+            "RMSE": 0.4679
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3247,
+            "MSE": 0.2288,
+            "RMSE": 0.4783
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3256,
+            "MSE": 0.223,
+            "RMSE": 0.4722
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3794,
+            "MSE": 0.3176,
+            "RMSE": 0.5635
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3917,
+            "MSE": 0.3297,
+            "RMSE": 0.5742
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2805,
+            "MSE": 0.1476,
+            "RMSE": 0.3842
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3043,
+            "MSE": 0.1815,
+            "RMSE": 0.426
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2994,
+            "MSE": 0.1759,
+            "RMSE": 0.4194
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3038,
+            "MSE": 0.1916,
+            "RMSE": 0.4377
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3191,
+            "MSE": 0.2088,
+            "RMSE": 0.457
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3323,
+            "MSE": 0.2466,
+            "RMSE": 0.4966
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3096,
+            "MSE": 0.194,
+            "RMSE": 0.4405
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.335,
+            "MSE": 0.2325,
+            "RMSE": 0.4822
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 100,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3415,
+            "MSE": 0.2625,
+            "RMSE": 0.5123
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3129,
+            "MSE": 0.1755,
+            "RMSE": 0.4189
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2792,
+            "MSE": 0.1503,
+            "RMSE": 0.3877
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3046,
+            "MSE": 0.1932,
+            "RMSE": 0.4396
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2804,
+            "MSE": 0.1593,
+            "RMSE": 0.3992
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3151,
+            "MSE": 0.2034,
+            "RMSE": 0.451
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2904,
+            "MSE": 0.1706,
+            "RMSE": 0.413
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2795,
+            "MSE": 0.1588,
+            "RMSE": 0.3985
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2975,
+            "MSE": 0.1785,
+            "RMSE": 0.4225
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3221,
+            "MSE": 0.2155,
+            "RMSE": 0.4642
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2619,
+            "MSE": 0.1309,
+            "RMSE": 0.3619
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2927,
+            "MSE": 0.1719,
+            "RMSE": 0.4146
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.292,
+            "MSE": 0.1588,
+            "RMSE": 0.3985
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2908,
+            "MSE": 0.1621,
+            "RMSE": 0.4026
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3302,
+            "MSE": 0.2124,
+            "RMSE": 0.4609
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3187,
+            "MSE": 0.2046,
+            "RMSE": 0.4523
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2882,
+            "MSE": 0.1563,
+            "RMSE": 0.3953
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2844,
+            "MSE": 0.1591,
+            "RMSE": 0.3989
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 150,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3066,
+            "MSE": 0.1933,
+            "RMSE": 0.4396
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2984,
+            "MSE": 0.1607,
+            "RMSE": 0.4009
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2679,
+            "MSE": 0.1351,
+            "RMSE": 0.3676
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2864,
+            "MSE": 0.1677,
+            "RMSE": 0.4095
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2725,
+            "MSE": 0.1447,
+            "RMSE": 0.3805
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2705,
+            "MSE": 0.1509,
+            "RMSE": 0.3884
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2788,
+            "MSE": 0.1478,
+            "RMSE": 0.3845
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2743,
+            "MSE": 0.147,
+            "RMSE": 0.3834
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2804,
+            "MSE": 0.1501,
+            "RMSE": 0.3874
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2809,
+            "MSE": 0.1579,
+            "RMSE": 0.3973
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.302,
+            "MSE": 0.1648,
+            "RMSE": 0.406
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2993,
+            "MSE": 0.1647,
+            "RMSE": 0.4058
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2833,
+            "MSE": 0.148,
+            "RMSE": 0.3846
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3055,
+            "MSE": 0.183,
+            "RMSE": 0.4278
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3272,
+            "MSE": 0.2171,
+            "RMSE": 0.4659
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3393,
+            "MSE": 0.2175,
+            "RMSE": 0.4664
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3233,
+            "MSE": 0.2065,
+            "RMSE": 0.4544
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3102,
+            "MSE": 0.1818,
+            "RMSE": 0.4264
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 200,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3304,
+            "MSE": 0.22,
+            "RMSE": 0.469
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2682,
+            "MSE": 0.1366,
+            "RMSE": 0.3695
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2641,
+            "MSE": 0.1271,
+            "RMSE": 0.3565
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2421,
+            "MSE": 0.1139,
+            "RMSE": 0.3375
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2574,
+            "MSE": 0.1348,
+            "RMSE": 0.3671
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2754,
+            "MSE": 0.1607,
+            "RMSE": 0.4009
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2386,
+            "MSE": 0.1309,
+            "RMSE": 0.3618
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2681,
+            "MSE": 0.1584,
+            "RMSE": 0.398
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2563,
+            "MSE": 0.1376,
+            "RMSE": 0.371
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.236,
+            "MSE": 0.1161,
+            "RMSE": 0.3408
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3142,
+            "MSE": 0.1839,
+            "RMSE": 0.4289
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2933,
+            "MSE": 0.1519,
+            "RMSE": 0.3897
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2823,
+            "MSE": 0.1444,
+            "RMSE": 0.38
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3212,
+            "MSE": 0.1808,
+            "RMSE": 0.4252
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2836,
+            "MSE": 0.1445,
+            "RMSE": 0.3801
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.5,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2665,
+            "MSE": 0.1384,
+            "RMSE": 0.372
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.3,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.2645,
+            "MSE": 0.1257,
+            "RMSE": 0.3545
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.5,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3039,
+            "MSE": 0.1892,
+            "RMSE": 0.435
+        }
+    },
+    {
+        "Fraction": 0.2,
+        "NumProviders": 250,
+        "SplittingType": "Non-IID",
+        "ContextSensitivity": 0.8,
+        "FedGNN_Threshold": 0.8,
+        "LLM_Thresholds": {
+            "tau": 0.5,
+            "alpha": 0.5,
+            "beta": 0.5,
+            "gamma": 0.5
+        },
+        "Metrics": {
+            "MAE": 0.3001,
+            "MSE": 0.181,
+            "RMSE": 0.4254
+        }
+    }
+]

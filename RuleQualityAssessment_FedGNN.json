@@ -1,0 +1,702 @@
+[
+    {
+        "Split": "IID",
+        "File": "lattice_20_100_0.2_0.2_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.653,
+            "Recall": 0.408889,
+            "Novelty": 0.292857,
+            "Consistency": 0.707143,
+            "Utility": 0.653
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_61_200_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.750872,
+            "Recall": 0.43396,
+            "Novelty": 0.281105,
+            "Consistency": 0.718895,
+            "Utility": 0.750872
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_19_100_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.6925,
+            "Recall": 0.441667,
+            "Novelty": 0.378571,
+            "Consistency": 0.621429,
+            "Utility": 0.6925
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_37_150_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.645735,
+            "Recall": 0.487605,
+            "Novelty": 0.393015,
+            "Consistency": 0.606985,
+            "Utility": 0.645735
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_44_150_0.2_0.8_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.6,
+            "Recall": 0.209171,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.6
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_2_50_0.2_0.2_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.691133,
+            "Recall": 0.509773,
+            "Novelty": 0.379142,
+            "Consistency": 0.620858,
+            "Utility": 0.691133
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_5_50_0.2_0.5_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.28254,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_24_100_0.2_0.5_0.8fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.5,
+            "Recall": 0.260753,
+            "Novelty": 0.25,
+            "Consistency": 0.75,
+            "Utility": 0.5
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_38_150_0.2_0.2_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.572,
+            "Recall": 0.325,
+            "Novelty": 0.325,
+            "Consistency": 0.675,
+            "Utility": 0.572
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_23_100_0.2_0.5_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.8,
+            "Recall": 0.410606,
+            "Novelty": 0.25,
+            "Consistency": 0.75,
+            "Utility": 0.8
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_40_150_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.598333,
+            "Recall": 0.494668,
+            "Novelty": 0.337597,
+            "Consistency": 0.662403,
+            "Utility": 0.598333
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_55_200_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.689402,
+            "Recall": 0.414019,
+            "Novelty": 0.392899,
+            "Consistency": 0.607101,
+            "Utility": 0.689402
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_58_200_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.587671,
+            "Recall": 0.491609,
+            "Novelty": 0.38,
+            "Consistency": 0.62,
+            "Utility": 0.587671
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_59_200_0.2_0.5_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.429,
+            "Recall": 0.217077,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.429
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_25_100_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.678725,
+            "Recall": 0.53196,
+            "Novelty": 0.385465,
+            "Consistency": 0.614535,
+            "Utility": 0.678725
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_43_150_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.665137,
+            "Recall": 0.450833,
+            "Novelty": 0.402105,
+            "Consistency": 0.597895,
+            "Utility": 0.665137
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_73_250_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.375,
+            "Recall": 0.228514,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.375
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_79_250_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.6803,
+            "Recall": 0.223463,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.6803
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_4_50_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.623582,
+            "Recall": 0.591033,
+            "Novelty": 0.37,
+            "Consistency": 0.63,
+            "Utility": 0.623582
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_7_50_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.67782,
+            "Recall": 0.520663,
+            "Novelty": 0.387,
+            "Consistency": 0.613,
+            "Utility": 0.67782
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_22_100_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.69269,
+            "Recall": 0.427491,
+            "Novelty": 0.317857,
+            "Consistency": 0.682143,
+            "Utility": 0.69269
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_76_250_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.8,
+            "Recall": 0.253687,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.8
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_62_200_0.2_0.8_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.4,
+            "Recall": 0.191556,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.4
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_1_50_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.685137,
+            "Recall": 0.535749,
+            "Novelty": 0.381557,
+            "Consistency": 0.618443,
+            "Utility": 0.685137
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_9_50_0.2_0.8_0.8fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.667,
+            "Recall": 0.381366,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.667
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_8_50_0.2_0.8_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.667,
+            "Recall": 0.368381,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.667
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_14_50_0.2_0.5_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.684132,
+            "Recall": 0.547877,
+            "Novelty": 0.369706,
+            "Consistency": 0.630294,
+            "Utility": 0.684132
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_85_250_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.59125,
+            "Recall": 0.395908,
+            "Novelty": 0.37,
+            "Consistency": 0.63,
+            "Utility": 0.59125
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_64_200_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.6618,
+            "Recall": 0.356109,
+            "Novelty": 0.34,
+            "Consistency": 0.66,
+            "Utility": 0.6618
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_31_100_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.694684,
+            "Recall": 0.445742,
+            "Novelty": 0.379825,
+            "Consistency": 0.620175,
+            "Utility": 0.694684
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_13_50_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.617495,
+            "Recall": 0.60384,
+            "Novelty": 0.369366,
+            "Consistency": 0.630634,
+            "Utility": 0.617495
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_82_250_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.402,
+            "Recall": 0.27,
+            "Novelty": 0.325,
+            "Consistency": 0.675,
+            "Utility": 0.402
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_17_50_0.2_0.8_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.682211,
+            "Recall": 0.538209,
+            "Novelty": 0.381593,
+            "Consistency": 0.618407,
+            "Utility": 0.682211
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_12_50_0.2_0.2_0.8fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.5,
+            "Recall": 0.438889,
+            "Novelty": 0.25,
+            "Consistency": 0.75,
+            "Utility": 0.5
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_52_150_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.597632,
+            "Recall": 0.469011,
+            "Novelty": 0.375943,
+            "Consistency": 0.624057,
+            "Utility": 0.597632
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_34_100_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.392012,
+            "Novelty": 0.39717,
+            "Consistency": 0.60283,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_49_150_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.535091,
+            "Recall": 0.49611,
+            "Novelty": 0.375,
+            "Consistency": 0.625,
+            "Utility": 0.535091
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_35_100_0.2_0.8_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.243791,
+            "Novelty": 0.325,
+            "Consistency": 0.675,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_10_50_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.68944,
+            "Recall": 0.516667,
+            "Novelty": 0.382921,
+            "Consistency": 0.617079,
+            "Utility": 0.68944
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_53_150_0.2_0.8_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.5,
+            "Recall": 0.231261,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.5
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_68_200_0.2_0.5_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.444,
+            "Recall": 0.22343,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.444
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_32_100_0.2_0.5_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.571,
+            "Recall": 0.345556,
+            "Novelty": 0.25,
+            "Consistency": 0.75,
+            "Utility": 0.571
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_29_100_0.2_0.2_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.240434,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_16_50_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.677824,
+            "Recall": 0.575152,
+            "Novelty": 0.382225,
+            "Consistency": 0.617775,
+            "Utility": 0.677824
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_88_250_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.338,
+            "Recall": 0.246206,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.338
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_70_200_0.2_0.8_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.538281,
+            "Recall": 0.505069,
+            "Novelty": 0.377387,
+            "Consistency": 0.622613,
+            "Utility": 0.538281
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_28_100_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.415278,
+            "Novelty": 0.386364,
+            "Consistency": 0.613636,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_46_150_0.2_0.2_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.65,
+            "Recall": 0.316947,
+            "Novelty": 0.3625,
+            "Consistency": 0.6375,
+            "Utility": 0.65
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_67_200_0.2_0.5_0.3fedgnn_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.587474,
+            "Recall": 0.37873,
+            "Novelty": 0.368421,
+            "Consistency": 0.631579,
+            "Utility": 0.587474
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_11_50_0.2_0.2_0.5fedgnn_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedGNN_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.694667,
+            "Recall": 0.46,
+            "Novelty": 0.35,
+            "Consistency": 0.65,
+            "Utility": 0.694667
+        }
+    }
+]

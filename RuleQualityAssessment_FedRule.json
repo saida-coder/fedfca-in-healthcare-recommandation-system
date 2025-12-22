@@ -1,0 +1,660 @@
+[
+    {
+        "Split": "IID",
+        "File": "lattice_61_200_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.558667,
+            "Recall": 0.364151,
+            "Novelty": 0.3875,
+            "Consistency": 0.6125,
+            "Utility": 0.558667
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_5_50_0.2_0.5_0.5fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.629871,
+            "Recall": 0.58636,
+            "Novelty": 0.365491,
+            "Consistency": 0.634509,
+            "Utility": 0.629871
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_37_150_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.6565,
+            "Recall": 0.32056,
+            "Novelty": 0.38125,
+            "Consistency": 0.61875,
+            "Utility": 0.6565
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_8_50_0.2_0.8_0.5fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.690184,
+            "Recall": 0.49484,
+            "Novelty": 0.308703,
+            "Consistency": 0.691297,
+            "Utility": 0.690184
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_38_150_0.2_0.2_0.5fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.625,
+            "Recall": 0.311436,
+            "Novelty": 0.3625,
+            "Consistency": 0.6375,
+            "Utility": 0.625
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_40_150_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.404767,
+            "Novelty": 0.392718,
+            "Consistency": 0.607282,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_44_150_0.2_0.8_0.5fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.667,
+            "Recall": 0.274183,
+            "Novelty": 0.25,
+            "Consistency": 0.75,
+            "Utility": 0.667
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_76_250_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.538368,
+            "Recall": 0.348233,
+            "Novelty": 0.384211,
+            "Consistency": 0.615789,
+            "Utility": 0.538368
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_56_200_0.2_0.2_0.5fedrule_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.429,
+            "Recall": 0.198639,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.429
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_22_100_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.751064,
+            "Recall": 0.380556,
+            "Novelty": 0.396809,
+            "Consistency": 0.603191,
+            "Utility": 0.751064
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_7_50_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.658487,
+            "Recall": 0.563811,
+            "Novelty": 0.370942,
+            "Consistency": 0.629058,
+            "Utility": 0.658487
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_43_150_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.38934,
+            "Novelty": 0.394444,
+            "Consistency": 0.605556,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_55_200_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.6936,
+            "Recall": 0.251331,
+            "Novelty": 0.37,
+            "Consistency": 0.63,
+            "Utility": 0.6936
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_23_100_0.2_0.5_0.5fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.325987,
+            "Novelty": 0.396809,
+            "Consistency": 0.603191,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_1_50_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.669025,
+            "Recall": 0.536789,
+            "Novelty": 0.379936,
+            "Consistency": 0.620064,
+            "Utility": 0.669025
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_79_250_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.614429,
+            "Recall": 0.255881,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.614429
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_26_100_0.2_0.8_0.5fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.609556,
+            "Recall": 0.499465,
+            "Novelty": 0.366667,
+            "Consistency": 0.633333,
+            "Utility": 0.609556
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_41_150_0.2_0.5_0.5fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.212977,
+            "Novelty": 0.378571,
+            "Consistency": 0.621429,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_73_250_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.345,
+            "Recall": 0.231911,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.345
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_19_100_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.68956,
+            "Recall": 0.533599,
+            "Novelty": 0.385296,
+            "Consistency": 0.614704,
+            "Utility": 0.68956
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_25_100_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.622653,
+            "Recall": 0.604151,
+            "Novelty": 0.3761,
+            "Consistency": 0.6239,
+            "Utility": 0.622653
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_58_200_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.568182,
+            "Recall": 0.291036,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.568182
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_2_50_0.2_0.2_0.5fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.678646,
+            "Recall": 0.560634,
+            "Novelty": 0.384375,
+            "Consistency": 0.615625,
+            "Utility": 0.678646
+        }
+    },
+    {
+        "Split": "IID",
+        "File": "lattice_4_50_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.643456,
+            "Recall": 0.604279,
+            "Novelty": 0.3712,
+            "Consistency": 0.6288,
+            "Utility": 0.643456
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_36_100_0.2_0.8_0.8fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.6,
+            "Recall": 0.353333,
+            "Novelty": 0.25,
+            "Consistency": 0.75,
+            "Utility": 0.6
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_11_50_0.2_0.2_0.5fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.3125,
+            "Novelty": 0.3625,
+            "Consistency": 0.6375,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_16_50_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.687844,
+            "Recall": 0.557675,
+            "Novelty": 0.377301,
+            "Consistency": 0.622699,
+            "Utility": 0.687844
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_17_50_0.2_0.8_0.5fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.705875,
+            "Recall": 0.51205,
+            "Novelty": 0.370494,
+            "Consistency": 0.629506,
+            "Utility": 0.705875
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_28_100_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.604559,
+            "Recall": 0.438066,
+            "Novelty": 0.395588,
+            "Consistency": 0.604412,
+            "Utility": 0.604559
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_67_200_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.485909,
+            "Recall": 0.332029,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.485909
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_14_50_0.2_0.5_0.5fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.647857,
+            "Recall": 0.311565,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.647857
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_85_250_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.634278,
+            "Recall": 0.308452,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.634278
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_50_150_0.2_0.5_0.5fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.75,
+            "Recall": 0.245923,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.75
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_35_100_0.2_0.8_0.5fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.667,
+            "Recall": 0.265306,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.667
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_13_50_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.70289,
+            "Recall": 0.521714,
+            "Novelty": 0.374496,
+            "Consistency": 0.625504,
+            "Utility": 0.70289
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_10_50_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 50.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.679362,
+            "Recall": 0.568462,
+            "Novelty": 0.379894,
+            "Consistency": 0.620106,
+            "Utility": 0.679362
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_49_150_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.60704,
+            "Recall": 0.481111,
+            "Novelty": 0.372,
+            "Consistency": 0.628,
+            "Utility": 0.60704
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_64_200_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.638389,
+            "Recall": 0.444146,
+            "Novelty": 0.387374,
+            "Consistency": 0.612626,
+            "Utility": 0.638389
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_88_250_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.752174,
+            "Recall": 0.212955,
+            "Novelty": 0.4,
+            "Consistency": 0.6,
+            "Utility": 0.752174
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_82_250_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 250.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.667,
+            "Recall": 0.224704,
+            "Novelty": 0.25,
+            "Consistency": 0.75,
+            "Utility": 0.667
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_53_150_0.2_0.8_0.5fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.625,
+            "Recall": 0.328519,
+            "Novelty": 0.325,
+            "Consistency": 0.675,
+            "Utility": 0.625
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_32_100_0.2_0.5_0.5fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.697021,
+            "Recall": 0.439646,
+            "Novelty": 0.37766,
+            "Consistency": 0.62234,
+            "Utility": 0.697021
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_52_150_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.683625,
+            "Recall": 0.286451,
+            "Novelty": 0.26875,
+            "Consistency": 0.73125,
+            "Utility": 0.683625
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_31_100_0.2_0.5_0.3fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.5,
+        "Metrics": {
+            "Precision": 0.600475,
+            "Recall": 0.467529,
+            "Novelty": 0.38125,
+            "Consistency": 0.61875,
+            "Utility": 0.600475
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_70_200_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 200.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.6454,
+            "Recall": 0.346667,
+            "Novelty": 0.37,
+            "Consistency": 0.63,
+            "Utility": 0.6454
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_34_100_0.2_0.8_0.3fedrule_thresh_llm.json",
+        "NumProviders": 100.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.8,
+        "Metrics": {
+            "Precision": 0.63303,
+            "Recall": 0.48036,
+            "Novelty": 0.343939,
+            "Consistency": 0.656061,
+            "Utility": 0.63303
+        }
+    },
+    {
+        "Split": "NON-IID",
+        "File": "lattice_46_150_0.2_0.2_0.3fedrule_thresh_llm.json",
+        "NumProviders": 150.0,
+        "ContextSensitivity": 0.2,
+        "FedRule_Threshold": 0.2,
+        "Metrics": {
+            "Precision": 0.746429,
+            "Recall": 0.375556,
+            "Novelty": 0.392857,
+            "Consistency": 0.607143,
+            "Utility": 0.746429
+        }
+    }
+]
